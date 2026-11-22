@@ -1,4 +1,4 @@
-<a href="https://axelopedia.page.gd"><img src="banner.svg" alt="AXEL - Aryan Singh, Agra, India. BCA student, aspiring AI and data science engineer." width="100%"/></a>
+<a href="https://axel.page.gd"><img src="banner.svg" alt="AXEL - Aryan Singh, Agra, India. BCA student, aspiring AI and data science engineer." width="100%"/></a>
 
 #### S T O R Y
 
@@ -39,7 +39,7 @@ BCA student at Sharda University, Agra, heading toward AI and data science. Musi
 #### C O N T A C T
 
 <p align="left">
-<a href="https://axelopedia.page.gd" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/PORTFOLIO-axelopedia-D7261E?style=for-the-badge&amp;labelColor=F2EBDC" alt="Portfolio"/></a>
+<a href="https://axel.page.gd" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/PORTFOLIO-axelopedia-D7261E?style=for-the-badge&amp;labelColor=F2EBDC" alt="Portfolio"/></a>
 <a href="https://instagram.com/axel.apk" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/INSTAGRAM-axel.apk-D7261E?style=for-the-badge&amp;labelColor=F2EBDC" alt="Instagram"/></a>
 <a href="https://www.linkedin.com/in/axelopedia" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LINKEDIN-axelopedia-D7261E?style=for-the-badge&amp;labelColor=F2EBDC" alt="LinkedIn"/></a>
 </p>
